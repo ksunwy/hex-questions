@@ -67,8 +67,8 @@ const StartPage: React.FC<StartPageProps> = ({
                     })}
                     {selectedHex && (
                         <>
-                            <img src="src/assets/selection.png" alt="selection frame" width={115} height={110} fetchPriority="high" className={`absolute pointer-events-none z-30 transition-all duration-300 selection ${selectedHex.className} min-w-28.75 min-h-27.5 -translate-x-3.25`} />
-                            <img src="src/assets/horse.png" alt="horse character" width={73} height={74} className={` absolute pointer-events-none z-40 transition-all duration-300 horse-character ${selectedHex.className} w-[73.09px] h-[73.57px] -translate-y-7 translate-x-2 `} />
+                            <img src="/assets/selection.png" alt="selection frame" width={115} height={110} fetchPriority="high" className={`absolute pointer-events-none z-30 transition-all duration-300 selection ${selectedHex.className} min-w-28.75 min-h-27.5 -translate-x-3.25`} />
+                            <img src="/assets/horse.png" alt="horse character" width={73} height={74} className={` absolute pointer-events-none z-40 transition-all duration-300 horse-character ${selectedHex.className} w-[73.09px] h-[73.57px] -translate-y-7 translate-x-2 `} />
                         </>
                     )}
                 </div>
